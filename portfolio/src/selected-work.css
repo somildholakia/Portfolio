@@ -1,0 +1,35 @@
+/* Keep the newer portfolio cards visually independent of the restored page. */
+.work{font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif;color:#202337;--muted:#51566d}
+.work a{font-family:inherit}
+.work h2,.work h3,.work p{margin:0}
+.work h2,.work h3{font-weight:700}
+.work h3{line-height:normal}
+.work p{line-height:1.65}
+.work a:focus-visible{outline-offset:-3px}
+.work .wrap{width:min(1130px,calc(100% - 64px));margin:0 auto}
+.work .label{font-size:13px;text-transform:uppercase;letter-spacing:.11em;font-weight:800;color:#414c99;display:inline-flex;align-items:center;gap:8px}
+.work .card-links svg,.work .all svg{width:12px;height:12px}
+.work{background:#eef0f8;border-block:1px solid #d9dced}
+.work>.wrap{padding-block:64px}
+.work .sec-head{display:grid;grid-template-columns:1fr 325px;gap:35px;align-items:end;margin-bottom:25px}
+.work .sec-head p,.work .card p{color:var(--muted)}
+.work h2{font-size:clamp(39px,5.3vw,70px);letter-spacing:-.075em;line-height:1.04;margin-top:8px}
+.work .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.work .card{background:#fcfcfd;border:1px solid #d9dced;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.work .shot{display:block;aspect-ratio:1.7;background:#e0e4f7;overflow:hidden}
+.work .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.work .card-copy{padding:19px;flex:1;display:flex;flex-direction:column}
+.work .card h3{font-size:25px;letter-spacing:-.045em;margin-block:6px 5px}
+.work .stack{display:flex;flex-wrap:wrap;gap:5px;list-style:none;padding:0;margin:13px 0}
+.work .stack li{border:1px solid #daddf0;border-radius:40px;padding:4px 8px;font-size:12px;color:#3d4678;font-weight:750}
+.work .card-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.work .card-links a,.work .all{color:#333f9c;display:inline-flex;gap:5px;align-items:center;font-size:14px;font-weight:800}
+.work .card-links a:hover,.work .all:hover{text-decoration:underline}
+.work .all{margin-top:20px}
+@media(max-width:780px){.work .sec-head{grid-template-columns:1fr 250px}}
+@media(max-width:600px){
+  .work .wrap{width:calc(100% - 34px)}
+  .work .sec-head,.work .grid{grid-template-columns:1fr}
+  .work .sec-head{gap:17px}
+  .work>.wrap{padding-block:44px}
+}
