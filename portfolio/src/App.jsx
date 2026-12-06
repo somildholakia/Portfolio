@@ -145,6 +145,7 @@ export default function App() {
             <div>
               <SectionHeading eyebrow="02 — A BIT ABOUT ME" title={<>Curious<br />by default.</>} />
               <p className="about-copy">I’m a Mumbai-based Computer Science student at Nirmala Memorial Foundation College of Commerce & Science, pursuing B.Sc. Computer Science (2024–2027). I enjoy building full-stack products, exploring AI/ML, and learning how software works under the hood.</p>
+              <p className="about-copy">At <a className="underline underline-offset-4" href="https://dyvona.in/"><strong>Dyvona</strong></a>, the software studio I founded, I build websites and web apps for businesses. I focus on practical tools: sites that help customers find and contact a business, booking flows that are easy to use, and dashboards that cut down on manual work.</p>
               <p className="about-copy">I’ve contributed to open-source programs, taken part in the McKinsey.org Forward Program, and worked on practical AI/ML projects through Coding Blocks School of Technology. I also share my learning journey publicly and connect with a growing developer community on LinkedIn.</p>
               <a className="text-link" href="https://www.linkedin.com/in/somilsomi/" target="_blank" rel="noreferrer">Follow the journey <FaArrowRight /></a>
             </div>
